@@ -12,15 +12,12 @@ A complete local development environment for modern data engineering workflows f
 - **MinIO S3-compatible storage** with automatic bucket creation
 - **PostgreSQL 15** backend option
 - **Automated setup** with health checks and password capture
-- **Sample DAGs** for common data engineering patterns
-- **Production-ready** Docker configuration
 
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Docker Engine 20.10+
-- Docker Compose 2.0+
-- 4GB+ available memory
+- Docker Engine
+- Docker Compose
 
 ### Installation
 
